@@ -1,0 +1,191 @@
+Applicant_ID,Applicant_Income,Coapplicant_Income,Employment_Status,Age,Marital_Status,Dependents,Credit_Score,Existing_Loans,DTI_Ratio,Savings,Collateral_Value,Loan_Amount,Loan_Term,Loan_Purpose,Property_Area,Education_Level,Gender,Employer_Category,Loan_Approved
+154,7791.0,7138.0,Contract,47.0,Married,2.0,775.0,1.0,0.28,9924.093922651933,23949.0,21505.0,48.0,Car,Rural,Not Graduate,Male,MNC,Yes
+665,10150.0,6924.0,Salaried,57.0,Single,1.0,669.0,1.0,0.39,9884.0,17718.0,11528.0,12.0,Education,Rural,Graduate,Female,Private,Yes
+377,18347.0,7424.0,Self-employed,35.0,Single,3.0,589.0,1.0,0.53,19464.0,2036.0,28621.0,36.0,Business,Semiurban,Graduate,Male,Business,No
+891,13694.0,8453.0,Salaried,50.0,Single,0.0,797.0,4.0,0.24,9877.0,49116.0,20545.717451523546,12.0,Home,Urban,Not Graduate,Female,MNC,Yes
+590,10427.0,2203.0,Salaried,27.0,Single,3.0,784.0,1.0,0.19,9924.093922651933,2611.0,8878.0,72.0,Home,Urban,Graduate,Male,MNC,Yes
+705,10801.714681440444,5098.534170153417,Contract,40.04709141274238,Single,3.0,627.0,4.0,0.5,296.0,44610.0,22804.0,24.0,Home,Urban,Not Graduate,Male,MNC,No
+28,13394.0,7141.0,Salaried,53.0,Married,0.0,735.0,4.0,0.36,18617.0,32642.0,30829.0,84.0,Car,Urban,Not Graduate,Male,Private,Yes
+538,3581.0,7904.0,Self-employed,40.04709141274238,Married,2.0,726.0,1.0,0.34661157024793393,4023.0,27425.0,1056.0,48.16574585635359,Personal,Urban,Not Graduate,Female,Private,Yes
+855,2814.0,1679.0,Self-employed,22.0,Married,2.0,738.0,0.0,0.2,5113.0,45235.0,4098.0,48.0,Car,Semiurban,Graduate,Female,Private,No
+343,18943.0,686.0,Salaried,38.0,Single,3.0,773.0,0.0,0.1,358.0,36366.0,37776.0,12.0,Business,Urban,Not Graduate,Male,Private,Yes
+47,3585.0,5941.0,Salaried,58.0,Single,0.0,632.0,1.9265927977839334,0.12,7400.0,47006.0,21323.0,12.0,Car,Rural,Graduate,Male,Unemployed,No
+449,3167.0,1949.0,Salaried,39.0,Single,0.0,733.0,1.0,0.14,15926.0,42471.0,3019.0,48.16574585635359,Car,Urban,Not Graduate,Male,Private,Yes
+,6964.0,5631.0,Unemployed,25.0,Single,1.0,712.0,3.0,0.51,14210.0,15954.0,11807.0,60.0,Home,Rural,Graduate,Male,Business,No
+589,19461.0,9771.0,Contract,37.0,Married,0.0,743.0,1.0,0.34661157024793393,3573.0,24795.0,33576.0,72.0,Car,Urban,Graduate,Female,Private,Yes
+620,6300.0,5342.0,Salaried,23.0,Single,1.0,623.0,0.0,0.24,646.0,43139.0,4952.0,12.0,Business,Semiurban,Graduate,Male,Private,No
+,7423.0,4388.0,Salaried,40.04709141274238,Married,1.0,647.0,3.0,0.57,9924.093922651933,17861.0,34387.0,48.0,Education,Rural,Graduate,Male,Business,No
+727,4590.0,6012.0,Salaried,26.0,Married,0.0,656.0,4.0,0.43,14547.0,9465.0,17042.0,48.0,Business,Rural,Not Graduate,Female,MNC,No
+87,10392.0,1639.0,Self-employed,47.0,Single,3.0,718.0,0.0,0.21,17248.0,24563.87052341598,3160.0,12.0,Education,Urban,Not Graduate,Male,Private,Yes
+318,2876.0,1007.0,Salaried,53.0,Married,1.0,586.0,1.0,0.5,15247.0,18164.0,25016.0,72.0,Business,Urban,Graduate,Male,Government,No
+971,17149.0,9011.0,Contract,58.0,Single,2.0,550.0,2.0,0.59,5153.0,24578.0,19413.0,36.0,Education,Rural,Graduate,Male,Business,No
+778,14219.0,7227.0,Salaried,58.0,Married,3.0,590.0,4.0,0.4,1525.0,20221.0,26538.0,48.0,Home,Urban,Graduate,Male,Private,No
+833,15429.0,7979.0,Self-employed,24.0,Married,3.0,636.0,4.0,0.24,3148.0,41011.0,28350.0,48.0,Car,Urban,Graduate,Male,Government,No
+935,11692.0,7967.0,Salaried,52.0,Married,1.0,618.0,0.0,0.33,10730.0,33298.0,6681.0,24.0,Personal,Rural,Graduate,Male,Business,No
+306,2853.0,9766.0,Contract,25.0,Married,1.0,795.0,3.0,0.32,18526.0,31655.0,20545.717451523546,72.0,Home,Urban,Graduate,Male,Private,Yes
+,19368.0,2368.0,Self-employed,42.0,Married,1.0,556.0,3.0,0.32,6185.0,40167.0,10492.0,72.0,Home,Urban,Graduate,Male,Government,No
+,16231.0,1316.0,Contract,40.04709141274238,Married,3.0,786.0,0.0,0.21,14126.0,24563.87052341598,2214.0,48.0,Personal,Urban,Graduate,Female,Private,Yes
+513,11588.0,352.0,Self-employed,41.0,Single,3.0,759.0,2.0,0.41,7412.0,13864.0,29783.0,72.0,Education,Urban,Graduate,Male,Business,No
+141,15808.0,3294.0,Contract,46.0,Married,1.0,769.0,3.0,0.39,1495.0,37245.0,23578.0,12.0,Business,Urban,Not Graduate,Male,Private,Yes
+861,9783.0,6099.0,Contract,31.0,Single,0.0,703.0,1.0,0.34661157024793393,2575.0,48348.0,26208.0,36.0,Education,Rural,Not Graduate,Male,Private,No
+596,3252.0,956.0,Salaried,59.0,Single,3.0,697.0,4.0,0.1,10786.0,8437.0,27365.0,48.0,Personal,Urban,Graduate,Male,Unemployed,No
+921,7588.0,4917.0,Salaried,57.0,Single,1.0,678.0,3.0,0.57,9924.093922651933,40551.0,3473.0,48.0,Car,Urban,Graduate,Male,Unemployed,No
+419,4143.0,5463.0,Self-employed,55.0,Single,3.0,675.0332871012482,1.9265927977839334,0.57,19231.0,31127.0,25686.0,12.0,Car,Rural,Not Graduate,Male,Business,No
+227,10801.714681440444,3845.0,Salaried,22.0,Married,2.0,550.0,4.0,0.14,4299.0,18961.0,3711.0,60.0,Education,Urban,Graduate,Male,Government,No
+937,2768.0,845.0,Salaried,58.0,Married,3.0,551.0,1.0,0.45,16152.0,6929.0,17720.0,12.0,Car,Urban,Not Graduate,Male,Private,No
+12,10322.0,8428.0,Self-employed,41.0,Married,1.0,743.0,4.0,0.23,9924.093922651933,38333.0,12085.0,84.0,Car,Semiurban,Graduate,Male,Government,Yes
+333,10308.0,9109.0,Salaried,28.0,Married,2.0,556.0,4.0,0.34,8606.0,24563.87052341598,7336.0,36.0,Business,Urban,Graduate,Male,Business,No
+602,8881.0,281.0,Salaried,49.0,Married,0.0,637.0,0.0,0.2,15522.0,38015.0,34405.0,12.0,Business,Rural,Graduate,Male,Unemployed,No
+856,18729.0,236.0,Salaried,57.0,Married,0.0,640.0,0.0,0.29,8419.0,6163.0,30888.0,48.0,Education,Urban,Not Graduate,Female,MNC,No
+972,14175.0,419.0,Contract,39.0,Married,2.0,693.0,2.0,0.38,1894.0,9243.0,31225.0,60.0,Business,Rural,Graduate,Female,Private,Yes
+860,12380.0,9732.0,Unemployed,46.0,Married,1.0,704.0,2.0,0.58,19249.0,38969.0,9253.0,84.0,Education,Semiurban,Graduate,Female,Private,No
+102,14685.0,3004.0,Salaried,40.0,Single,2.0,777.0,1.0,0.5,14908.0,15202.0,22354.0,12.0,Car,Urban,Graduate,Male,Government,No
+289,9206.0,6924.0,Salaried,27.0,Single,0.0,635.0,3.0,0.39,15588.0,22553.0,21425.0,48.0,Personal,Semiurban,Graduate,Female,Private,No
+559,2404.0,9444.0,Salaried,56.0,Married,1.0,770.0,1.9265927977839334,0.2,14838.0,5913.0,33596.0,60.0,Personal,Urban,Not Graduate,Male,MNC,No
+955,13271.0,8648.0,Salaried,35.0,Single,0.0,751.0,4.0,0.35,14799.0,7614.0,26322.0,48.0,Education,Urban,Graduate,Male,Private,Yes
+129,3306.0,7124.0,Salaried,54.0,Married,2.0,653.0,1.0,0.19,17625.0,36665.0,28962.0,12.0,Car,Urban,Graduate,Male,Private,No
+760,8988.0,7285.0,Salaried,51.0,Married,3.0,560.0,1.0,0.54,17342.0,33370.0,9266.0,84.0,Business,Urban,Graduate,Male,Business,No
+231,10050.0,726.0,Salaried,40.04709141274238,Married,1.4777777777777779,566.0,3.0,0.35,7953.0,14706.0,24608.0,72.0,Home,Rural,Not Graduate,Female,Business,No
+232,14757.0,2736.0,Unemployed,21.0,Married,3.0,661.0,4.0,0.55,4784.0,5974.0,28898.0,48.0,Home,Urban,Not Graduate,Male,MNC,No
+626,19144.0,7595.0,Salaried,28.0,Married,0.0,745.0,0.0,0.32,234.0,26415.0,17005.0,36.0,Home,Urban,Graduate,Male,MNC,Yes
+739,16309.0,2137.0,Self-employed,26.0,Single,0.0,562.0,1.0,0.48,12929.0,24563.87052341598,38857.0,84.0,Car,Rural,Graduate,Male,Government,No
+261,14468.0,4133.0,Contract,54.0,Married,0.0,708.0,1.0,0.22,6684.0,18812.0,38116.0,72.0,Personal,Urban,Graduate,Male,Private,Yes
+443,19101.0,8905.0,Salaried,36.0,Married,2.0,761.0,0.0,0.11,9924.093922651933,17862.0,5486.0,72.0,Home,Urban,Graduate,Female,MNC,Yes
+2,2860.0,2679.0,Salaried,46.0,Married,3.0,621.0,2.0,0.3,2580.0,49272.0,38687.0,48.16574585635359,Car,Semiurban,Graduate,Male,Private,No
+144,13649.0,9126.0,Salaried,40.04709141274238,Married,1.0,618.0,4.0,0.46,10720.0,28013.0,17979.0,24.0,Car,Urban,Graduate,Male,Government,No
+,4612.0,2969.0,Salaried,32.0,Married,1.0,606.0,2.0,0.6,5901.0,17535.0,6624.0,36.0,Home,Semiurban,Not Graduate,Female,Business,No
+58,2161.0,9328.0,Salaried,40.04709141274238,Married,2.0,657.0,1.0,0.48,14312.0,14026.0,4093.0,12.0,Business,Urban,Graduate,Female,Government,No
+17,7051.0,2541.0,Unemployed,38.0,Married,2.0,724.0,0.0,0.23,9475.0,18033.0,8820.0,48.0,Personal,Urban,Graduate,Female,Private,Yes
+,6809.0,269.0,Salaried,44.0,Married,1.0,587.0,4.0,0.2,14481.0,26490.0,29767.0,84.0,Personal,Urban,Not Graduate,Male,Business,No
+65,19262.0,4853.0,Salaried,21.0,Married,0.0,551.0,3.0,0.36,4016.0,1746.0,39995.0,60.0,Business,Urban,Graduate,Female,Government,No
+726,15046.0,4882.0,Salaried,43.0,Married,3.0,660.0,3.0,0.41,9924.093922651933,44513.0,27398.0,72.0,Business,Urban,Graduate,Female,Business,No
+465,13493.0,634.0,Salaried,57.0,Married,1.0,684.0,4.0,0.2,2328.0,26519.0,21593.0,84.0,Business,Rural,Not Graduate,Female,Unemployed,Yes
+864,17328.0,285.0,Contract,40.0,Married,0.0,719.0,1.0,0.54,8656.0,20229.0,36421.0,48.0,Education,Rural,Graduate,Female,Government,No
+7,18850.0,2768.0,Salaried,58.0,Married,0.0,687.0,0.0,0.48,14635.0,8991.0,26143.0,24.0,Home,Rural,Graduate,Male,Private,No
+88,15067.0,6185.0,Salaried,49.0,Married,2.0,730.0,2.0,0.49,16009.0,28555.0,21133.0,60.0,Personal,Urban,Not Graduate,Male,Private,No
+423,7644.0,4167.0,Salaried,35.0,Married,1.0,606.0,3.0,0.55,4979.0,49714.0,9733.0,24.0,Car,Urban,Graduate,Male,Private,No
+725,15918.0,140.0,Self-employed,52.0,Married,3.0,571.0,3.0,0.53,3407.0,34875.0,1868.0,60.0,Car,Rural,Not Graduate,Male,Private,No
+414,18048.0,7099.0,Salaried,26.0,Single,2.0,731.0,1.0,0.51,8215.0,24762.0,33269.0,36.0,Personal,Rural,Graduate,Female,Business,No
+,13479.0,3230.0,Salaried,49.0,Single,0.0,553.0,1.0,0.38,2723.0,22082.0,1497.0,24.0,Home,Urban,Graduate,Female,Unemployed,No
+188,16257.0,3430.0,Salaried,58.0,Married,0.0,675.0332871012482,2.0,0.39,5591.0,15945.0,5694.0,72.0,Car,Semiurban,Graduate,Male,MNC,No
+202,11874.0,2632.0,Salaried,41.0,Single,3.0,675.0332871012482,4.0,0.12,9924.093922651933,591.0,3460.0,12.0,Home,Semiurban,Not Graduate,Male,MNC,No
+212,4557.0,7486.0,Self-employed,31.0,Married,3.0,755.0,0.0,0.37,3130.0,28082.0,14142.0,60.0,Car,Urban,Graduate,Female,Business,Yes
+776,9984.0,6674.0,Unemployed,55.0,Married,2.0,615.0,3.0,0.29,13767.0,49954.0,16977.0,72.0,Car,Urban,Graduate,Female,Private,No
+579,12015.0,7029.0,Salaried,54.0,Single,2.0,691.0,4.0,0.57,19333.0,24509.0,28690.0,48.0,Education,Urban,Graduate,Male,Private,No
+156,2202.0,7980.0,Salaried,35.0,Single,1.0,652.0,0.0,0.38,9663.0,48817.0,34525.0,48.0,Car,Urban,Graduate,Female,Business,No
+648,12160.0,302.0,Self-employed,47.0,Married,2.0,727.0,1.0,0.56,8630.0,33826.0,1763.0,72.0,Education,Rural,Graduate,Male,Private,No
+749,18608.0,6441.0,Salaried,33.0,Married,3.0,606.0,4.0,0.46,11284.0,31403.0,30531.0,48.16574585635359,Car,Rural,Graduate,Female,Private,No
+746,15746.0,2359.0,Self-employed,45.0,Single,0.0,669.0,2.0,0.33,2550.0,24563.87052341598,15325.0,12.0,Car,Urban,Not Graduate,Male,Private,Yes
+582,9239.0,3192.0,Self-employed,40.04709141274238,Single,0.0,553.0,2.0,0.14,13785.0,43417.0,3010.0,84.0,Personal,Urban,Graduate,Male,Government,No
+238,10754.0,7312.0,Salaried,29.0,Married,0.0,795.0,1.9265927977839334,0.53,1159.0,21695.0,37649.0,72.0,Home,Rural,Graduate,Male,Government,No
+412,4967.0,5797.0,Salaried,40.04709141274238,Married,3.0,697.0,4.0,0.58,1095.0,3017.0,33926.0,36.0,Home,Urban,Not Graduate,Male,Government,No
+601,15051.0,9235.0,Contract,35.0,Married,0.0,756.0,2.0,0.24,3891.0,27301.0,25824.0,84.0,Education,Urban,Graduate,Male,Private,Yes
+376,7878.0,5626.0,Salaried,26.0,Married,1.0,738.0,0.0,0.5,12510.0,3065.0,18866.0,24.0,Car,Urban,Not Graduate,Male,Private,No
+480,8588.0,458.0,Salaried,24.0,Single,3.0,675.0332871012482,0.0,0.55,17922.0,10220.0,13569.0,48.0,Car,Urban,Not Graduate,Male,Private,No
+334,7949.0,8073.0,Salaried,46.0,Married,2.0,798.0,1.9265927977839334,0.6,11616.0,16078.0,10630.0,36.0,Business,Urban,Graduate,Male,Private,No
+,8238.0,5757.0,Salaried,32.0,Married,0.0,590.0,2.0,0.49,14150.0,39161.0,15817.0,12.0,Business,Urban,Graduate,Female,Unemployed,No
+770,10512.0,4815.0,Salaried,33.0,Married,3.0,749.0,0.0,0.3,16409.0,12877.0,20545.717451523546,36.0,Business,Rural,Graduate,Male,Private,Yes
+177,4911.0,9005.0,Contract,30.0,Married,0.0,692.0,1.0,0.2,14599.0,20101.0,1815.0,12.0,Personal,Urban,Not Graduate,Female,Private,Yes
+866,9147.0,4037.0,Unemployed,49.0,Single,1.4777777777777779,602.0,2.0,0.15,16661.0,26997.0,18522.0,48.0,Car,Urban,Graduate,Female,MNC,No
+488,10801.714681440444,4904.0,Salaried,23.0,Married,1.0,630.0,3.0,0.31,15300.0,7147.0,36109.0,24.0,Car,Semiurban,Graduate,Male,Private,No
+711,4472.0,8234.0,Contract,50.0,Single,0.0,781.0,2.0,0.37,16391.0,15957.0,14429.0,48.16574585635359,Car,Urban,Graduate,Male,Unemployed,Yes
+915,14997.0,5656.0,Unemployed,59.0,Married,3.0,740.0,0.0,0.21,1249.0,43372.0,33250.0,60.0,Car,Urban,Graduate,Male,Business,Yes
+10,13363.0,2599.0,Contract,35.0,Single,3.0,726.0,1.0,0.34661157024793393,3022.0,29693.0,22182.0,60.0,Personal,Rural,Graduate,Female,Government,Yes
+,15545.0,4232.0,Salaried,55.0,Single,0.0,593.0,4.0,0.38,16105.0,34283.0,29242.0,84.0,Education,Urban,Graduate,Female,Unemployed,No
+849,14298.0,2493.0,Salaried,23.0,Single,1.0,641.0,2.0,0.23,331.0,34319.0,32283.0,48.16574585635359,Education,Rural,Not Graduate,Female,Business,No
+288,9343.0,1704.0,Unemployed,28.0,Married,0.0,662.0,1.0,0.25,694.0,16991.0,5676.0,24.0,Education,Urban,Graduate,Female,Private,Yes
+816,19586.0,7843.0,Salaried,31.0,Married,0.0,780.0,2.0,0.16,5897.0,35886.0,20589.0,60.0,Home,Urban,Graduate,Female,Business,Yes
+466,3542.0,1925.0,Salaried,29.0,Single,1.0,675.0332871012482,2.0,0.2,19115.0,9107.0,10470.0,48.16574585635359,Car,Rural,Graduate,Male,MNC,Yes
+437,15923.0,9768.0,Contract,25.0,Single,1.0,702.0,0.0,0.4,5137.0,10564.0,34092.0,84.0,Business,Urban,Graduate,Male,Government,No
+49,3021.0,2866.0,Unemployed,46.0,Single,3.0,552.0,1.0,0.23,10516.0,10686.0,7021.0,12.0,Home,Urban,Graduate,Male,Private,No
+,15403.0,2719.0,Salaried,37.0,Married,2.0,708.0,1.0,0.34661157024793393,12043.0,37812.0,26772.0,36.0,Car,Urban,Not Graduate,Female,Private,No
+,12789.0,6704.0,Salaried,31.0,Married,0.0,792.0,2.0,0.27,11528.0,40438.0,27199.0,84.0,Education,Urban,Not Graduate,Female,Unemployed,Yes
+997,3279.0,6356.0,Self-employed,58.0,Married,1.0,646.0,3.0,0.19,9924.093922651933,18361.0,22563.0,12.0,Business,Urban,Graduate,Female,Government,No
+388,10801.714681440444,1607.0,Contract,21.0,Married,3.0,646.0,1.0,0.36,13568.0,27974.0,32115.0,84.0,Home,Semiurban,Graduate,Female,Unemployed,No
+857,12541.0,7446.0,Salaried,58.0,Married,3.0,643.0,1.0,0.34,2881.0,16065.0,9097.0,60.0,Education,Urban,Graduate,Male,Business,No
+600,17781.0,9508.0,Self-employed,23.0,Single,3.0,675.0332871012482,3.0,0.5,13844.0,24563.87052341598,19790.0,36.0,Business,Rural,Graduate,Female,MNC,No
+540,7713.0,6895.0,Contract,57.0,Single,2.0,678.0,3.0,0.34,17100.0,1860.0,9559.0,36.0,Education,Semiurban,Graduate,Male,Government,Yes
+375,6611.0,1682.0,Self-employed,23.0,Married,2.0,601.0,4.0,0.34661157024793393,11986.0,24563.87052341598,27911.0,72.0,Business,Urban,Graduate,Female,Business,No
+612,12320.0,8467.0,Contract,36.0,Single,1.0,727.0,1.0,0.5,14935.0,25230.0,3128.0,72.0,Personal,Urban,Graduate,Female,Private,No
+929,10801.714681440444,2964.0,Unemployed,43.0,Married,2.0,679.0,4.0,0.57,17206.0,45592.0,9212.0,72.0,Business,Rural,Graduate,Female,Business,No
+,8042.0,9989.0,Salaried,37.0,Married,1.4777777777777779,576.0,4.0,0.44,19541.0,19043.0,28066.0,60.0,Car,Urban,Graduate,Female,Private,No
+796,16060.0,8841.0,Self-employed,39.0,Married,3.0,640.0,4.0,0.34661157024793393,19194.0,45530.0,7553.0,60.0,Business,Urban,Graduate,Male,Private,No
+282,3409.0,9477.0,Salaried,51.0,Single,1.0,771.0,0.0,0.5,3094.0,36047.0,18434.0,24.0,Home,Semiurban,Graduate,Male,Private,No
+355,15284.0,3356.0,Self-employed,22.0,Married,2.0,677.0,0.0,0.59,15326.0,24563.87052341598,31013.0,60.0,Car,Rural,Graduate,Male,Government,No
+502,5627.0,7979.0,Self-employed,40.0,Single,2.0,750.0,2.0,0.21,9617.0,24563.87052341598,9463.0,48.0,Car,Semiurban,Graduate,Male,Government,Yes
+76,4027.0,481.0,Salaried,56.0,Married,1.0,737.0,2.0,0.29,11109.0,36486.0,30119.0,36.0,Car,Urban,Not Graduate,Male,Private,No
+771,3342.0,1072.0,Contract,55.0,Married,1.0,580.0,1.0,0.49,1806.0,40731.0,32094.0,84.0,Personal,Rural,Graduate,Male,Private,No
+,15931.0,8680.0,Contract,43.0,Single,2.0,754.0,4.0,0.34661157024793393,19203.0,32370.0,31175.0,12.0,Personal,Rural,Not Graduate,Male,Private,Yes
+31,10838.0,341.0,Salaried,33.0,Married,1.4777777777777779,757.0,2.0,0.46,7234.0,24563.87052341598,13391.0,84.0,Personal,Semiurban,Graduate,Female,Unemployed,No
+83,14666.0,5760.0,Salaried,28.0,Single,2.0,752.0,2.0,0.58,15390.0,20092.0,24752.0,60.0,Home,Semiurban,Graduate,Male,Government,No
+591,10580.0,1390.0,Self-employed,33.0,Single,0.0,755.0,4.0,0.52,10639.0,24563.87052341598,28609.0,48.0,Car,Urban,Graduate,Female,Unemployed,No
+450,3062.0,6732.0,Salaried,56.0,Married,0.0,732.0,2.0,0.55,11704.0,46104.0,16919.0,12.0,Home,Semiurban,Graduate,Female,Government,No
+835,8359.0,7426.0,Salaried,35.0,Single,2.0,565.0,1.0,0.34661157024793393,7933.0,33305.0,28453.0,60.0,Education,Semiurban,Graduate,Female,Government,No
+38,12233.0,8646.0,Salaried,55.0,Single,1.0,685.0,3.0,0.38,10073.0,26246.0,21282.0,24.0,Business,Rural,Graduate,Male,MNC,Yes
+190,18646.0,3760.0,Contract,25.0,Single,1.0,695.0,4.0,0.4,9924.093922651933,11019.0,2934.0,84.0,Car,Urban,Graduate,Male,MNC,No
+94,11762.0,3549.0,Salaried,47.0,Single,2.0,676.0,2.0,0.5,10097.0,25251.0,37700.0,12.0,Business,Urban,Graduate,Female,MNC,No
+766,4219.0,9.0,Self-employed,55.0,Married,1.0,675.0332871012482,2.0,0.49,9924.093922651933,34579.0,27598.0,24.0,Car,Semiurban,Graduate,Female,Government,No
+374,18364.0,4179.0,Unemployed,42.0,Married,0.0,772.0,4.0,0.54,17885.0,21781.0,15732.0,84.0,Education,Rural,Graduate,Female,Private,No
+149,15877.0,5098.534170153417,Contract,49.0,Married,2.0,605.0,1.0,0.22,897.0,21143.0,20545.717451523546,84.0,Education,Rural,Not Graduate,Male,Private,No
+594,17254.0,619.0,Self-employed,23.0,Married,3.0,572.0,1.0,0.29,4975.0,9304.0,19161.0,84.0,Home,Rural,Graduate,Male,Government,No
+140,5304.0,6737.0,Contract,27.0,Married,1.0,646.0,3.0,0.36,690.0,19928.0,32126.0,36.0,Personal,Urban,Graduate,Male,MNC,No
+704,16369.0,6471.0,Salaried,52.0,Single,1.4777777777777779,595.0,1.9265927977839334,0.55,18248.0,48217.0,26838.0,84.0,Business,Semiurban,Graduate,Female,MNC,No
+845,12147.0,3374.0,Contract,32.0,Married,1.0,757.0,0.0,0.34661157024793393,16059.0,20446.0,13262.0,60.0,Home,Semiurban,Graduate,Male,Business,Yes
+314,16599.0,1136.0,Self-employed,22.0,Married,1.0,698.0,4.0,0.14,4637.0,3822.0,8207.0,72.0,Business,Urban,Graduate,Male,Private,Yes
+669,18748.0,7114.0,Salaried,48.0,Married,0.0,780.0,3.0,0.27,4761.0,12239.0,5643.0,12.0,Car,Rural,Graduate,Female,Government,Yes
+126,12230.0,4806.0,Salaried,21.0,Married,2.0,771.0,3.0,0.54,3574.0,28026.0,20545.717451523546,48.0,Business,Urban,Not Graduate,Male,Private,No
+819,7408.0,5098.534170153417,Salaried,38.0,Married,2.0,667.0,2.0,0.1,17500.0,33333.0,10745.0,84.0,Car,Rural,Graduate,Male,Business,Yes
+884,3645.0,5962.0,Self-employed,35.0,Married,3.0,674.0,3.0,0.59,13828.0,24563.87052341598,14890.0,84.0,Car,Rural,Not Graduate,Male,Unemployed,No
+696,10801.714681440444,8927.0,Salaried,36.0,Married,0.0,584.0,4.0,0.22,3186.0,24563.87052341598,20545.717451523546,48.0,Personal,Semiurban,Not Graduate,Male,Private,No
+805,6670.0,4358.0,Contract,54.0,Married,3.0,662.0,4.0,0.38,7507.0,12846.0,17350.0,36.0,Car,Urban,Graduate,Female,Private,Yes
+276,9455.0,5098.534170153417,Salaried,39.0,Married,2.0,754.0,1.0,0.28,19628.0,17110.0,11547.0,48.16574585635359,Car,Rural,Graduate,Female,Private,Yes
+919,12395.0,5901.0,Self-employed,52.0,Single,0.0,705.0,2.0,0.21,16226.0,30540.0,39869.0,48.0,Personal,Rural,Not Graduate,Male,Private,Yes
+50,13653.0,4788.0,Unemployed,26.0,Married,2.0,639.0,1.9265927977839334,0.44,7396.0,37449.0,37903.0,12.0,Business,Rural,Graduate,Male,Private,No
+160,4327.0,7126.0,Self-employed,23.0,Married,1.0,607.0,0.0,0.1,11236.0,8775.0,8273.0,60.0,Car,Rural,Not Graduate,Female,Private,No
+643,5900.0,5238.0,Self-employed,34.0,Married,2.0,711.0,1.9265927977839334,0.34661157024793393,14691.0,43481.0,38834.0,84.0,Business,Semiurban,Graduate,Female,Private,No
+694,6632.0,5592.0,Self-employed,31.0,Married,0.0,725.0,2.0,0.13,17700.0,44331.0,10481.0,48.0,Education,Urban,Graduate,Male,Private,Yes
+21,10666.0,8996.0,Unemployed,51.0,Married,3.0,617.0,0.0,0.54,10825.0,14901.0,10649.0,12.0,Business,Rural,Graduate,Male,MNC,No
+233,19429.0,1913.0,Unemployed,43.0,Single,3.0,640.0,3.0,0.23,15185.0,10928.0,2919.0,24.0,Business,Semiurban,Graduate,Female,MNC,No
+614,9043.0,2289.0,Salaried,34.0,Married,0.0,651.0,3.0,0.35,15823.0,49262.0,29080.0,72.0,Education,Rural,Graduate,Male,Government,Yes
+116,12817.0,7119.0,Unemployed,38.0,Married,0.0,786.0,3.0,0.52,929.0,17045.0,15235.0,48.0,Business,Urban,Graduate,Male,MNC,No
+248,14946.0,1640.0,Contract,23.0,Married,1.0,608.0,0.0,0.25,5967.0,27759.0,4339.0,36.0,Business,Rural,Not Graduate,Female,MNC,No
+473,19749.0,5383.0,Salaried,35.0,Married,2.0,566.0,4.0,0.57,5205.0,35757.0,6067.0,84.0,Education,Urban,Graduate,Female,Unemployed,No
+721,7622.0,6542.0,Salaried,59.0,Single,0.0,601.0,2.0,0.44,6922.0,38311.0,27118.0,60.0,Education,Urban,Graduate,Male,Private,No
+869,15635.0,9958.0,Salaried,37.0,Married,0.0,746.0,1.9265927977839334,0.39,5704.0,10327.0,16775.0,24.0,Home,Urban,Graduate,Male,MNC,Yes
+317,18388.0,4543.0,Salaried,24.0,Single,3.0,791.0,2.0,0.58,12500.0,5914.0,22545.0,24.0,Business,Semiurban,Graduate,Male,Private,No
+804,7984.0,1343.0,Salaried,31.0,Married,1.4777777777777779,628.0,1.9265927977839334,0.41,16528.0,14246.0,39976.0,36.0,Car,Urban,Not Graduate,Female,Private,No
+846,2793.0,9208.0,Contract,40.0,Single,1.0,608.0,3.0,0.12,8000.0,24563.87052341598,20545.717451523546,60.0,Home,Rural,Graduate,Male,Private,No
+274,5863.0,317.0,Salaried,33.0,Single,1.0,734.0,2.0,0.11,8026.0,29486.0,12158.0,84.0,Home,Semiurban,Not Graduate,Male,Private,Yes
+180,7759.0,271.0,Self-employed,58.0,Single,1.0,554.0,4.0,0.25,632.0,41798.0,26037.0,72.0,Home,Urban,Not Graduate,Male,MNC,No
+305,12966.0,3741.0,Salaried,53.0,Married,2.0,636.0,4.0,0.14,15732.0,44440.0,29490.0,48.16574585635359,Home,Rural,Graduate,Female,Business,No
+,16502.0,2074.0,Salaried,31.0,Married,2.0,614.0,3.0,0.12,6610.0,24059.0,5861.0,48.0,Car,Urban,Graduate,Female,Private,No
+750,14819.0,5047.0,Unemployed,58.0,Single,3.0,675.0332871012482,1.0,0.31,18050.0,48651.0,18996.0,24.0,Business,Rural,Not Graduate,Male,MNC,No
+701,10258.0,2989.0,Unemployed,46.0,Single,1.0,589.0,3.0,0.3,9924.093922651933,5193.0,30894.0,48.0,Business,Urban,Graduate,Female,Government,No
+703,8371.0,6228.0,Contract,38.0,Married,0.0,617.0,3.0,0.36,18296.0,3536.0,6079.0,84.0,Education,Rural,Graduate,Female,Private,No
+324,10801.714681440444,2382.0,Contract,34.0,Single,0.0,755.0,3.0,0.38,1004.0,9916.0,20479.0,84.0,Car,Semiurban,Graduate,Male,MNC,Yes
+713,3761.0,5445.0,Contract,48.0,Single,2.0,648.0,4.0,0.34661157024793393,17801.0,46008.0,15901.0,48.0,Business,Urban,Graduate,Male,Business,No
+990,10801.714681440444,7758.0,Contract,24.0,Married,0.0,611.0,1.0,0.45,16320.0,30552.0,2645.0,36.0,Business,Semiurban,Not Graduate,Male,Government,No
+850,16153.0,6813.0,Salaried,48.0,Single,0.0,730.0,0.0,0.2,17805.0,13584.0,20545.717451523546,36.0,Education,Urban,Not Graduate,Female,MNC,Yes
+637,6188.0,9991.0,Salaried,40.0,Single,3.0,791.0,0.0,0.34661157024793393,18074.0,29739.0,8835.0,12.0,Education,Semiurban,Graduate,Female,Private,Yes
+391,12636.0,984.0,Self-employed,45.0,Married,3.0,592.0,1.0,0.21,5141.0,1485.0,23889.0,48.0,Business,Rural,Graduate,Male,Private,No
+316,17979.0,7009.0,Contract,59.0,Single,2.0,694.0,2.0,0.14,11471.0,36157.0,23203.0,24.0,Education,Rural,Graduate,Male,Private,Yes
+730,12787.0,8564.0,Self-employed,57.0,Single,1.4777777777777779,776.0,4.0,0.17,13465.0,21353.0,21561.0,48.0,Business,Semiurban,Graduate,Female,Government,Yes
+145,3636.0,3042.0,Self-employed,24.0,Married,2.0,731.0,1.0,0.28,5873.0,21876.0,34746.0,36.0,Business,Urban,Not Graduate,Male,Business,No
+695,8288.0,1440.0,Self-employed,35.0,Married,0.0,603.0,0.0,0.11,7130.0,22185.0,9520.0,12.0,Car,Rural,Graduate,Female,Unemployed,No
+104,19868.0,329.0,Contract,50.0,Married,2.0,747.0,0.0,0.22,16279.0,8065.0,18993.0,12.0,Education,Urban,Graduate,Female,Unemployed,Yes
+761,16594.0,1300.0,Contract,47.0,Married,3.0,675.0,3.0,0.29,493.0,4295.0,12183.0,36.0,Personal,Urban,Graduate,Male,Government,Yes
+745,17385.0,7102.0,Salaried,26.0,Single,1.0,562.0,0.0,0.36,13301.0,17182.0,31810.0,48.16574585635359,Business,Rural,Graduate,Male,Private,No
+841,17770.0,3874.0,Contract,34.0,Married,3.0,551.0,1.0,0.23,770.0,1415.0,28430.0,60.0,Education,Urban,Graduate,Male,Private,No
+285,10096.0,2383.0,Salaried,22.0,Single,1.0,713.0,3.0,0.43,17973.0,24260.0,36017.0,24.0,Education,Urban,Graduate,Male,Private,No
+392,7726.0,5776.0,Salaried,30.0,Married,2.0,726.0,2.0,0.33,3951.0,14713.0,5179.0,36.0,Education,Urban,Graduate,Female,Private,Yes
+,10801.714681440444,5233.0,Salaried,36.0,Married,0.0,767.0,3.0,0.25,5041.0,49906.0,29804.0,48.0,Education,Rural,Not Graduate,Male,MNC,Yes
+387,7536.0,3610.0,Salaried,24.0,Married,1.0,797.0,1.0,0.15,4114.0,5988.0,12519.0,60.0,Home,Urban,Graduate,Male,Unemployed,Yes
+950,10801.714681440444,4737.0,Salaried,45.0,Single,0.0,788.0,2.0,0.33,5435.0,44971.0,20545.717451523546,24.0,Education,Rural,Graduate,Male,Private,Yes
+974,17070.0,3302.0,Self-employed,55.0,Married,0.0,552.0,4.0,0.26,15439.0,6998.0,3696.0,48.0,Education,Urban,Not Graduate,Male,Business,No
+920,18241.0,9325.0,Salaried,56.0,Married,1.0,652.0,4.0,0.53,10588.0,49524.0,23733.0,36.0,Car,Urban,Graduate,Male,MNC,No
+,3353.0,9579.0,Salaried,59.0,Single,0.0,758.0,3.0,0.15,3883.0,12529.0,25796.0,12.0,Business,Semiurban,Not Graduate,Male,Private,No
+524,11337.0,6295.0,Salaried,29.0,Single,1.0,558.0,0.0,0.34,9924.093922651933,47723.0,26669.0,48.16574585635359,Education,Urban,Graduate,Male,Private,No
+228,13296.0,1796.0,Unemployed,40.04709141274238,Single,0.0,716.0,3.0,0.32,14120.0,20044.0,26198.0,12.0,Home,Urban,Graduate,Male,Business,Yes
+22,4747.0,74.0,Contract,50.0,Married,1.0,591.0,0.0,0.36,9193.0,24563.87052341598,31255.0,60.0,Car,Urban,Graduate,Male,Business,No
+331,7177.0,7491.0,Contract,38.0,Married,1.0,675.0332871012482,1.0,0.39,16537.0,29263.0,39796.0,48.16574585635359,Personal,Semiurban,Graduate,Female,Private,No
+658,16178.0,5098.534170153417,Salaried,28.0,Single,0.0,616.0,1.9265927977839334,0.19,11696.0,45590.0,39055.0,12.0,Education,Urban,Not Graduate,Male,Business,No
