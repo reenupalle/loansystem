@@ -1,0 +1,4 @@
+Model,cv_accuracy,cv_precision,cv_recall,cv_f1,test_accuracy,test_precision,test_recall,test_f1
+KNN,0.813,0.712,0.673,0.691,0.795,0.691,0.633,0.661
+SVM,0.892,0.848,0.798,0.822,0.9,0.887,0.783,0.832
+Gradient Boosting,0.961,0.914,0.966,0.939,0.953,0.905,0.95,0.927
